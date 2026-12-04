@@ -22,8 +22,8 @@
 
 | 프로젝트 | 맡은 일 | 결과 |
 | --- | --- | --- |
-| [그래빗](https://gravit-cs.vercel.app)<br>CS 학습 서비스<br>11인 팀 · FE 2인 | 첫 화면에서 쓰지 않는 코드를 별도로 불러오도록 분리했습니다<br>기존 동작을 테스트로 확인하며 화면을 FSD 구조로 옮겼습니다<br>Claude Code와 Codex가 같은 규칙과 검사를 따르도록 개발 하네스를 구성했습니다 | 첫 로딩 JS 841 → 507 KiB (−40%)<br>화면 8개를 검증 기준(AC) 89개로 검증 |
-| [모여](https://www.moyeo.app)<br>일정·위치 조율 서비스<br>5인 팀 · FE 2인 | Android WebView에서만 메시지를 받지 못하던 원인을 찾아 수정했습니다 | iOS·Android 출시<br>가입 106명 |
+| [그래빗](https://gravit-cs.vercel.app)<br>CS 학습 서비스<br>11인 팀 · FE 2인 | <ul><li>첫 화면에서 쓰지 않는 코드를 별도로 불러오도록 분리했습니다</li><li>기존 동작을 테스트로 확인하며 화면을 FSD 구조로 옮겼습니다</li><li>Claude Code와 Codex가 같은 규칙과 검사를 따르도록 개발 하네스를 구성했습니다</li><li>iOS 개발자가 없어 WebView 기반 앱 구현부터 심사 대응·출시까지 맡았습니다</li></ul> | 첫 로딩 JS 841 → 507 KiB (−40%)<br>화면 8개를 검증 기준(AC) 89개로 검증<br>iOS 앱 출시 |
+| [모여](https://www.moyeo.app)<br>일정·위치 조율 서비스<br>5인 팀 · FE 2인 | <ul><li>Android WebView에서만 메시지를 받지 못하던 원인을 찾아 수정했습니다</li></ul> | iOS·Android 출시<br>가입 106명 |
 
 ### 기술
 
